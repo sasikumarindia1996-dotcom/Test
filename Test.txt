@@ -1,4 +1,2 @@
-I am a Master Here
-I am payment
-I am login
+I am footer
 
